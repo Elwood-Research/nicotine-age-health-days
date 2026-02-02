@@ -1,0 +1,142 @@
+\documentclass[12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{placeins}
+\usepackage{float}
+\usepackage{caption}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+
+\title{Recent Nicotine Use and Health-Related Quality of Life: Age-Modified Associations with Physically and Mentally Unhealthy Days in NHANES 2005--2012}
+\author{Elwood Research}
+\date{February 2, 2026}
+
+\begin{document}
+\doublespacing
+\maketitle
+
+\begin{abstract}
+\textbf{Background:} The CDC Healthy Days measures quantify recent health-related quality of life (HRQOL) as the number of days in the past 30 days when physical or mental health was not good. Nicotine use is associated with adverse health outcomes, but whether associations with unhealthy-day burden differ across age remains less well characterized.
+
+\textbf{Methods:} We pooled National Health and Nutrition Examination Survey (NHANES) cycles 2005--2012 and analyzed adults aged 18 years and older. Recent nicotine use was defined as any nicotine-containing product use in the past 5 days (yes/no). Outcomes were physically unhealthy days and mentally unhealthy days in the past 30 days (0--30). We fit survey-weighted linear regression models with an age-by-nicotine interaction, adjusting for sex, race/ethnicity, education, poverty income ratio, and survey cycle; standard errors were clustered by primary sampling unit.
+
+\textbf{Results:} In the analytic base sample (n=16{,}628), recent nicotine use was associated with more physically unhealthy days and more mentally unhealthy days. The nicotine--physical unhealthy days association strengthened with age (interaction $\beta$=0.024 days per year; p=0.033). In contrast, the nicotine--mental unhealthy days association attenuated with age (interaction $\beta$=-0.010 days per year; p=0.0056).
+
+\textbf{Conclusions:} Recent nicotine use is associated with higher physical and mental unhealthy-day burden, but effect modification by age differs by domain: physical unhealthy-day differences are larger at older ages, whereas mental unhealthy-day differences are larger at younger-to-middle ages. These findings support age- and domain-tailored approaches when monitoring HRQOL impacts of nicotine exposure.
+\end{abstract}
+
+\section{Introduction}
+Health-related quality of life (HRQOL) is a core population-health outcome because it captures symptom burden and functional impact beyond disease prevalence and mortality. The CDC Healthy Days measures (HRQOL-4) provide simple, surveillance-oriented outcomes that quantify the number of days in the past 30 days when physical or mental health was not good \citep{Moriarty2003HealthyDays}. Retest reliability is generally moderate-to-excellent, though some evidence suggests lower reliability at older ages, which is relevant when evaluating age interactions \citep{Andresen2003RetestReliabilityHRQOL}.
+
+Nicotine and tobacco exposure remain major, modifiable determinants of chronic disease and premature mortality. Across HRQOL instruments, smoking and tobacco exposure are consistently linked to worse quality of life \citep{Vogl2012SmokingHRQOLEngland}. Nicotine use is also strongly patterned by psychosocial distress and depressive disorders; longitudinal and meta-analytic evidence suggests that smoking is associated with higher risk of depression, while cessation is associated with improvements in mental health \citep{Taylor2014MentalHealthAfterCessation}. However, less is known about how recent nicotine use across products relates to short-term, count-based HRQOL outcomes and whether these associations differ across the adult age continuum.
+
+Age is a plausible effect modifier. Physical symptom burden increases with age due to cumulative disease burden and reduced physiological reserve, potentially amplifying the translation of nicotine exposure into physical unhealthy-day counts. In contrast, population patterns of mental distress may differ across age, and the coupling of nicotine use with stress, withdrawal, and affective symptoms may be stronger at younger-to-middle ages \citep{Kobau2004SadBlueDepressedDays}. This study evaluates whether age modifies associations between recent nicotine use and (1) physically unhealthy days and (2) mentally unhealthy days using NHANES 2005--2012.
+
+\section{Methods}
+\subsection{Study design and population}
+We conducted a cross-sectional analysis of NHANES 2005--2012 (four 2-year cycles). NHANES uses a complex, multistage probability sampling design to represent the U.S. civilian non-institutionalized population.
+
+Participants were included if they were aged 18 years or older and had non-missing values for recent nicotine use, age, core covariates, and the outcome for the specific model.
+
+\subsection{Exposure: recent nicotine use}
+Recent nicotine use was defined as self-reported use of any nicotine-containing product in the past 5 days (yes/no). The question wording includes combustible and smokeless tobacco products and nicotine replacement therapy products.
+
+\subsection{Outcomes: CDC Healthy Days}
+Outcomes were the number of physically unhealthy days and mentally unhealthy days in the past 30 days (each bounded 0--30). Non-substantive responses (e.g., ``refused'' or ``don't know'') were treated as missing.
+
+\subsection{Covariates}
+We adjusted for sex, race/ethnicity, education, poverty income ratio, and survey cycle to reduce confounding by sociodemographic factors associated with both nicotine use and HRQOL.
+
+\subsection{Data quality rules}
+Continuous variables (age, poverty income ratio, and the outcome within each model) were screened for extreme outliers and observations with $|z|>4$ were removed prior to modeling. For categorical covariates, levels with less than 5\% weighted membership were excluded.
+
+\subsection{Survey weighting and statistical analysis}
+Analyses used interview sample weights pooled across cycles by dividing the 2-year weight by four. We fit survey-weighted linear regression models with an age-by-nicotine interaction:
+\begin{equation}
+Y = \beta_0 + \beta_1\,\text{Nicotine} + \beta_2\,\text{Age} + \beta_3\,(\text{Nicotine}\times\text{Age}) + \gamma^T\,\mathbf{C} + \varepsilon,
+\end{equation}
+where $Y$ is physically or mentally unhealthy days and $\mathbf{C}$ denotes covariates. Standard errors were clustered by NHANES primary sampling unit. We present interaction estimates with 95\% confidence intervals and visualize predicted unhealthy days across age for nicotine users and non-users.
+
+\section{Results}
+\subsection{Descriptive characteristics}
+Table~\ref{tab:descriptives} summarizes weighted descriptive statistics by recent nicotine use.
+
+\begin{table}[H]
+\centering
+\caption{Weighted descriptive statistics by recent nicotine use}
+\label{tab:descriptives}
+\input{../04-analysis/outputs/tables/table1_descriptives.tex}
+\end{table}
+
+\subsection{Regression models and interaction tests}
+Key model terms are summarized in Tables~\ref{tab:modelphys} and \ref{tab:modelment}.
+
+\begin{table}[H]
+\centering
+\caption{Key regression terms: physically unhealthy days}
+\label{tab:modelphys}
+\input{../04-analysis/outputs/tables/model_physical_key_terms.tex}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Key regression terms: mentally unhealthy days}
+\label{tab:modelment}
+\input{../04-analysis/outputs/tables/model_mental_key_terms.tex}
+\end{table}
+
+Physically unhealthy days were higher among recent nicotine users, and the age-by-nicotine interaction was positive (p=0.033), indicating larger nicotine-associated differences at older ages. Mentally unhealthy days were also higher among recent nicotine users, but the age-by-nicotine interaction was negative (p=0.0056), indicating attenuation of nicotine-associated differences with increasing age.
+
+\subsection{Predicted unhealthy days by age}
+Figures~\ref{fig:predphys} and \ref{fig:predment} show predicted unhealthy days across age for nicotine users and non-users.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\linewidth]{../04-analysis/outputs/figures/predicted_physical_unhealthy_days.png}
+\caption{Predicted physically unhealthy days by age and recent nicotine use (95\% CI).}
+\label{fig:predphys}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\linewidth]{../04-analysis/outputs/figures/predicted_mental_unhealthy_days.png}
+\caption{Predicted mentally unhealthy days by age and recent nicotine use (95\% CI).}
+\label{fig:predment}
+\end{figure}
+
+\FloatBarrier
+
+\subsection{STROBE flow}
+Figure~\ref{fig:strobe} describes exclusions and the analytic base construction.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\linewidth]{../04-analysis/outputs/figures/strobe_flow.png}
+\caption{STROBE flow diagram for the analytic base sample.}
+\label{fig:strobe}
+\end{figure}
+
+\section{Discussion}
+Recent nicotine use was associated with higher unhealthy-day burden in both domains. However, age modified these associations in opposite directions: nicotine-associated differences in physically unhealthy days were larger at older ages, whereas nicotine-associated differences in mentally unhealthy days were larger at younger-to-middle ages.
+
+The age-amplified association for physical unhealthy days is consistent with a life-course vulnerability framework in which nicotine exposure translates more readily into physical symptom-days among older adults with higher baseline cardiopulmonary burden and reduced reserve. Smoking-related decrements in broader HRQOL metrics vary across age strata in population studies \citep{Vogl2012SmokingHRQOLEngland}.
+
+In contrast, the age-attenuated association for mental unhealthy days may reflect differences in baseline mental distress across age and heterogeneous reasons for nicotine use. Younger-to-middle adults may have stronger coupling of nicotine exposure to stress, withdrawal, sleep disruption, or depressive symptoms, consistent with surveillance evidence on distressed days and mental health patterns \citep{Kobau2004SadBlueDepressedDays} and broader evidence linking smoking and mental health \citep{Taylor2014MentalHealthAfterCessation}. Additionally, the exposure definition includes nicotine replacement therapy products, which may be more common in older adults attempting cessation; this could attenuate associations with mental unhealthy days at older ages by mixing different user profiles.
+
+\subsection{Limitations}
+This study is cross-sectional and cannot establish causality; reverse causality (worse health prompting nicotine use) and residual confounding are possible. Healthy Days outcomes are bounded counts and may be zero-inflated; we used linear models for interpretability and robust variance estimation, but alternative count-model specifications may yield different effect-scale interpretations. The exposure definition captures any nicotine-containing product use in the past 5 days and does not distinguish product type or intensity.
+
+\subsection{Implications}
+Monitoring HRQOL impacts of nicotine exposure may benefit from age- and domain-specific interpretation. Physical HRQOL decrements associated with nicotine exposure appear more pronounced at older ages, while mental HRQOL decrements appear more pronounced at younger-to-middle ages. These patterns may support tailored cessation messaging and targeted supportive services addressing physical symptom burden in older adults and mental distress in younger adults.
+
+\section{Conclusions}
+In NHANES 2005--2012, recent nicotine use was associated with higher physically and mentally unhealthy-day burden, with opposing age effect modification by domain. Future research should examine product-specific and biomarker-informed nicotine exposure definitions and evaluate whether these interaction patterns persist in more recent survey cycles.
+
+\bibliographystyle{unsrtnat}
+\bibliography{../01-literature/references}
+
+\end{document}

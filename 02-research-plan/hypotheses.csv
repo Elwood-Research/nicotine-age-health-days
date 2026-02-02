@@ -1,0 +1,6 @@
+hypothesis_id,priority,outcome,exposure,modifier,direction,scale,test,notes
+H1,primary,Physically unhealthy days (past 30 days),Recent nicotine use (yes/no),Age (years),Positive interaction (stronger nicotine association at older ages),Additive (days),p-value for age×nicotine term < 0.05,Primary interaction hypothesis
+H2,secondary,Mentally unhealthy days (past 30 days),Recent nicotine use (yes/no),Age (years),Negative interaction (stronger nicotine association at younger ages),Additive (days),p-value for age×nicotine term < 0.05,Direction informed by age-patterning of mental distress in population surveillance
+H3,secondary,Physically unhealthy days (past 30 days),Recent nicotine use (yes/no),None,Nicotine use associated with more unhealthy days,Additive (days),p-value for nicotine main effect < 0.05,Main effect evaluated at centered age in interaction model
+H4,secondary,Mentally unhealthy days (past 30 days),Recent nicotine use (yes/no),None,Nicotine use associated with more unhealthy days,Additive (days),p-value for nicotine main effect < 0.05,Main effect evaluated at centered age in interaction model
+H5,secondary,Physically unhealthy days (past 30 days),Age (years),None,Older age associated with more unhealthy days,Additive (days),p-value for age main effect < 0.05,Main effect evaluated among non-users at reference nicotine level

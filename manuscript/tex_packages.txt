@@ -1,0 +1,8 @@
+apa
+natbib
+graphicx
+placeins
+float
+caption
+booktabs
+hyperref

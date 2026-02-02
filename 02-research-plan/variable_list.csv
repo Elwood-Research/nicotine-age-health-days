@@ -1,0 +1,14 @@
+dataset,cycles,variable_code,label,role,type,coding_notes
+DEMO,D-G,SEQN,Participant ID,Merge key,identifier,Unique participant identifier
+DEMO,D-G,RIDAGEYR,Age (years),Effect modifier,continuous,Centered at weighted mean for interaction interpretation
+DEMO,D-G,RIAGENDR,Sex,Covariate,categorical,1=Male; 2=Female
+DEMO,D-G,RIDRETH1,Race/ethnicity,Covariate,categorical,Use standard NHANES categories; drop levels <5% weighted membership
+DEMO,D-G,DMDEDUC2,Education level,Covariate,categorical,Adult education (20+); harmonize across cycles; drop levels <5%
+DEMO,D-G,INDFMPIR,Poverty income ratio,Covariate,continuous,Household income-to-poverty ratio
+DEMO,D-G,SDMVPSU,Survey PSU,Design,cluster,Cluster for robust SE
+DEMO,D-G,SDMVSTRA,Survey stratum,Design,stratum,Used for descriptive stratification
+DEMO,D-G,WTINT2YR,Interview sample weight,Weight,continuous,Pooled weight = WTINT2YR / 4 cycles
+HSQ,D-G,HSQ470,Physically unhealthy days (past 30 days),Outcome,continuous_bounded,Range 0-30; 77/99 coded as missing
+HSQ,D-G,HSQ480,Mentally unhealthy days (past 30 days),Outcome,continuous_bounded,Range 0-30; 77/99 coded as missing
+HSQ,D-G,HSD010,Self-rated general health (optional),Descriptive,categorical,Used for sample description only
+SMQRTU,D-G,SMQ680,Any nicotine-containing product use (past 5 days),Exposure,categorical_binary,Yes/No; treat non-substantive responses as missing
